@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Paleta inspirada en el dashboard web -->
+    <Color x:Key="Primary">#FF4FA8</Color>
+    <Color x:Key="PrimaryDark">#C73882</Color>
+    <Color x:Key="PrimaryDarkText">#0F0D18</Color>
+    <Color x:Key="Secondary">#22C7F0</Color>
+    <Color x:Key="SecondaryDarkText">#9EDDF0</Color>
+    <Color x:Key="Tertiary">#7C3AED</Color>
+
+    <Color x:Key="White">#F8F7FF</Color>
+    <Color x:Key="Black">#0C0B12</Color>
+    <Color x:Key="Magenta">#FF4FA8</Color>
+    <Color x:Key="MidnightBlue">#131126</Color>
+    <Color x:Key="OffBlack">#121021</Color>
+
+    <Color x:Key="Gray100">#E7E5F7</Color>
+    <Color x:Key="Gray200">#CCC7E8</Color>
+    <Color x:Key="Gray300">#A6A0C7</Color>
+    <Color x:Key="Gray400">#827CA3</Color>
+    <Color x:Key="Gray500">#5C587A</Color>
+    <Color x:Key="Gray600">#3E3A5A</Color>
+    <Color x:Key="Gray900">#1A182B</Color>
+    <Color x:Key="Gray950">#100F1B</Color>
+
+    <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource Primary}" />
+    <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource Secondary}" />
+    <SolidColorBrush x:Key="TertiaryBrush" Color="{StaticResource Tertiary}" />
+    <SolidColorBrush x:Key="WhiteBrush" Color="{StaticResource White}" />
+    <SolidColorBrush x:Key="BlackBrush" Color="{StaticResource Black}" />
+
+    <SolidColorBrush x:Key="Gray100Brush" Color="{StaticResource Gray100}" />
+    <SolidColorBrush x:Key="Gray200Brush" Color="{StaticResource Gray200}" />
+    <SolidColorBrush x:Key="Gray300Brush" Color="{StaticResource Gray300}" />
+    <SolidColorBrush x:Key="Gray400Brush" Color="{StaticResource Gray400}" />
+    <SolidColorBrush x:Key="Gray500Brush" Color="{StaticResource Gray500}" />
+    <SolidColorBrush x:Key="Gray600Brush" Color="{StaticResource Gray600}" />
+    <SolidColorBrush x:Key="Gray900Brush" Color="{StaticResource Gray900}" />
+    <SolidColorBrush x:Key="Gray950Brush" Color="{StaticResource Gray950}" />
+</ResourceDictionary>

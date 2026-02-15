@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGestorTecnologia.Pages.LoginPage"
+             Title="Ingreso Vendedor"
+             NavigationPage.HasNavigationBar="False">
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#0A0911" Offset="0.0" />
+                <GradientStop Color="#121025" Offset="0.45" />
+                <GradientStop Color="#0B1320" Offset="1.0" />
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Border WidthRequest="240"
+                HeightRequest="240"
+                BackgroundColor="#33FF4FA8"
+                StrokeThickness="0"
+                TranslationX="-95"
+                TranslationY="-40"
+                HorizontalOptions="Start"
+                VerticalOptions="Start"
+                StrokeShape="RoundRectangle 120" />
+
+        <Border WidthRequest="200"
+                HeightRequest="200"
+                BackgroundColor="#3322C7F0"
+                StrokeThickness="0"
+                TranslationX="110"
+                TranslationY="130"
+                HorizontalOptions="End"
+                VerticalOptions="Start"
+                StrokeShape="RoundRectangle 100" />
+
+        <ScrollView>
+            <VerticalStackLayout Padding="20,40,20,20" Spacing="14">
+                <Border x:Name="HeroCard"
+                        Stroke="#3F3A5D"
+                        StrokeShape="RoundRectangle 22"
+                        BackgroundColor="#161425"
+                        Padding="20"
+                        Opacity="0"
+                        TranslationY="20">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="Gestor de Tecnologia"
+                               FontSize="30"
+                               FontAttributes="Bold"
+                               TextColor="#F8F7FF" />
+
+                        <Label Text="Panel movil de ventas"
+                               FontSize="14"
+                               TextColor="#B8B5D6" />
+
+                        <Label Text="Acceso exclusivo para Vendedor"
+                               TextColor="#22C7F0"
+                               FontSize="13" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border x:Name="LoginCard"
+                        Stroke="#3F3A5D"
+                        StrokeShape="RoundRectangle 22"
+                        BackgroundColor="#171629"
+                        Padding="18"
+                        Opacity="0"
+                        TranslationY="28">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="Iniciar sesion"
+                               FontAttributes="Bold"
+                               FontSize="20"
+                               TextColor="#F8F7FF" />
+
+                        <Border Stroke="#4E4870"
+                                BackgroundColor="#0F1020"
+                                StrokeShape="RoundRectangle 14"
+                                Padding="10,6">
+                            <Entry x:Name="NombreEntry"
+                                   Placeholder="Nombre de usuario"
+                                   PlaceholderColor="#8085A6"
+                                   TextColor="#FFFFFF"
+                                   ClearButtonVisibility="WhileEditing" />
+                        </Border>
+
+                        <Button x:Name="IngresarButton"
+                                Text="Entrar al panel vendedor"
+                                Clicked="OnIngresarClicked"
+                                BackgroundColor="#FF4FA8"
+                                TextColor="White" />
+
+                        <ActivityIndicator x:Name="LoadingIndicator"
+                                           IsVisible="False"
+                                           IsRunning="False"
+                                           Color="#22C7F0" />
+
+                        <Label x:Name="MensajeLabel"
+                               TextColor="#FF9BB0"
+                               FontSize="13" />
+
+                        <Label Text="Demo: Vendedor Demo"
+                               FontSize="12"
+                               TextColor="#9893BC" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

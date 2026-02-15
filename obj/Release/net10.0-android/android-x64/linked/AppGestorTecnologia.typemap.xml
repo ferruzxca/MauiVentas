@@ -1,0 +1,8 @@
+<api type="release" assembly-name="AppGestorTecnologia" mvid="5e82245dba164ab2aa88d0e06c644c20">
+  <module assembly-name="AppGestorTecnologia" mvid="5e82245dba164ab2aa88d0e06c644c20" mvid-bytes="XSSCXha6skqqiNDgbGRMIA==">
+    <types-scratch>
+      <entry key="crc64de694cca7ef810d2/MainActivity" java-name="crc64de694cca7ef810d2/MainActivity" managed-type-name="AppGestorTecnologia.MainActivity" token="33554443" />
+      <entry key="crc64de694cca7ef810d2/MainApplication" java-name="crc64de694cca7ef810d2/MainApplication" managed-type-name="AppGestorTecnologia.MainApplication" token="33554444" />
+    </types-scratch>
+  </module>
+</api>

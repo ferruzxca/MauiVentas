@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:model="clr-namespace:AppGestorTecnologia.Models"
+             x:Class="AppGestorTecnologia.Pages.ProductosPage"
+             NavigationPage.HasNavigationBar="False"
+             Title="Panel Vendedor">
+    <Grid Padding="16,30,16,16"
+          RowDefinitions="Auto,Auto,Auto,Auto,*"
+          RowSpacing="10">
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#0A0911" Offset="0.0" />
+                <GradientStop Color="#121025" Offset="0.5" />
+                <GradientStop Color="#0D1523" Offset="1.0" />
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Border WidthRequest="170"
+                HeightRequest="170"
+                BackgroundColor="#22FF4FA8"
+                StrokeThickness="0"
+                TranslationX="-90"
+                TranslationY="-30"
+                HorizontalOptions="Start"
+                VerticalOptions="Start"
+                StrokeShape="RoundRectangle 85" />
+
+        <Border WidthRequest="170"
+                HeightRequest="170"
+                BackgroundColor="#2222C7F0"
+                StrokeThickness="0"
+                TranslationX="95"
+                TranslationY="190"
+                HorizontalOptions="End"
+                VerticalOptions="Start"
+                StrokeShape="RoundRectangle 85" />
+
+        <Border x:Name="HeaderCard"
+                Grid.Row="0"
+                Stroke="#3F3A5D"
+                StrokeShape="RoundRectangle 20"
+                BackgroundColor="#171527"
+                Padding="14"
+                Opacity="0"
+                TranslationY="20">
+            <VerticalStackLayout Spacing="10">
+                <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+                    <VerticalStackLayout Grid.Column="0" Spacing="2">
+                        <Label Text="Panel Vendedor"
+                               FontSize="25"
+                               FontAttributes="Bold"
+                               TextColor="#F8F7FF" />
+                        <Label x:Name="UsuarioLabel"
+                               FontSize="12"
+                               TextColor="#B5B0D4" />
+                    </VerticalStackLayout>
+
+                    <Button Grid.Column="1"
+                            Text="Actualizar"
+                            Clicked="OnActualizarClicked"
+                            BackgroundColor="#2D2946"
+                            TextColor="#F8F7FF"
+                            FontSize="12"
+                            Padding="10,6" />
+
+                    <Button Grid.Column="2"
+                            Text="Salir"
+                            Clicked="OnCerrarSesionClicked"
+                            BackgroundColor="#3B1F36"
+                            TextColor="#FFD6EA"
+                            FontSize="12"
+                            Padding="10,6" />
+                </Grid>
+            </VerticalStackLayout>
+        </Border>
+
+        <Grid Grid.Row="1" ColumnDefinitions="*,*" ColumnSpacing="10">
+            <Border Stroke="#3F3A5D"
+                    StrokeShape="RoundRectangle 16"
+                    BackgroundColor="#191732"
+                    Padding="12">
+                <VerticalStackLayout>
+                    <Label Text="Ventas del dia"
+                           FontSize="12"
+                           TextColor="#A9A3CA" />
+                    <Label x:Name="VentasHoyLabel"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="#22C7F0" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Grid.Column="1"
+                    Stroke="#3F3A5D"
+                    StrokeShape="RoundRectangle 16"
+                    BackgroundColor="#191732"
+                    Padding="12">
+                <VerticalStackLayout>
+                    <Label Text="Total vendido"
+                           FontSize="12"
+                           TextColor="#A9A3CA" />
+                    <Label x:Name="TotalHoyLabel"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="#FF4FA8" />
+                </VerticalStackLayout>
+            </Border>
+        </Grid>
+
+        <Border x:Name="SellCard"
+                Grid.Row="2"
+                Stroke="#3F3A5D"
+                StrokeShape="RoundRectangle 18"
+                BackgroundColor="#171629"
+                Padding="14"
+                Opacity="0"
+                TranslationY="24">
+            <VerticalStackLayout Spacing="10">
+                <Label Text="Venta rapida"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="#F8F7FF" />
+
+                <Label x:Name="ProductoSeleccionadoLabel"
+                       Text="Selecciona un producto de la lista."
+                       TextColor="#D8D5EE"
+                       FontSize="14" />
+
+                <Label x:Name="StockSeleccionadoLabel"
+                       TextColor="#9FA7CC"
+                       FontSize="12" />
+
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12" VerticalOptions="Center">
+                    <VerticalStackLayout Grid.Column="0" Spacing="2">
+                        <Label Text="Cantidad"
+                               FontSize="12"
+                               TextColor="#A9A3CA" />
+                        <Label x:Name="CantidadValueLabel"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#F8F7FF" />
+                    </VerticalStackLayout>
+
+                    <Stepper x:Name="CantidadStepper"
+                             Grid.Column="1"
+                             Minimum="1"
+                             Maximum="1"
+                             Increment="1"
+                             Value="1"
+                             ValueChanged="OnCantidadChanged"
+                             WidthRequest="170" />
+                </Grid>
+
+                <Grid ColumnDefinitions="*,Auto" VerticalOptions="Center">
+                    <Label Text="Total estimado"
+                           TextColor="#A9A3CA" />
+                    <Label x:Name="TotalVentaLabel"
+                           Grid.Column="1"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#22C7F0" />
+                </Grid>
+
+                <Button x:Name="VenderButton"
+                        Text="Vender y generar ticket"
+                        Clicked="OnVenderClicked"
+                        BackgroundColor="#FF4FA8"
+                        TextColor="White"
+                        IsEnabled="False" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Label x:Name="MensajeLabel"
+               Grid.Row="3"
+               TextColor="#FFAAC1"
+               FontSize="13" />
+
+        <RefreshView Grid.Row="4" IsRefreshing="False" Refreshing="OnListRefreshing">
+            <CollectionView x:Name="ProductosCollection"
+                            SelectionMode="Single"
+                            SelectionChanged="OnProductoSelected"
+                            ItemsLayout="VerticalList"
+                            Margin="0,4,0,0">
+                <CollectionView.EmptyView>
+                    <Label Text="No hay productos activos."
+                           HorizontalTextAlignment="Center"
+                           VerticalTextAlignment="Center"
+                           TextColor="#AFA9CC" />
+                </CollectionView.EmptyView>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="model:ProductoDto">
+                        <Border Margin="0,0,0,10"
+                                Padding="12"
+                                Stroke="#4B456B"
+                                StrokeShape="RoundRectangle 16"
+                                BackgroundColor="#171629">
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                                <VerticalStackLayout Spacing="4">
+                                    <Label Text="{Binding Nombre}"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           TextColor="#FFFFFF" />
+                                    <Label Text="{Binding Marca}"
+                                           FontSize="12"
+                                           TextColor="#B4AFD3" />
+                                    <Label Text="{Binding Descripcion}"
+                                           FontSize="12"
+                                           TextColor="#9490B2" />
+                                </VerticalStackLayout>
+
+                                <VerticalStackLayout Grid.Column="1" Spacing="4" HorizontalOptions="End">
+                                    <Border BackgroundColor="#2A2444"
+                                            StrokeThickness="0"
+                                            Padding="8,4"
+                                            StrokeShape="RoundRectangle 10">
+                                        <Label Text="{Binding Cantidad_Stock, StringFormat='Stock: {0}'}"
+                                               FontSize="11"
+                                               TextColor="#DAD4FF" />
+                                    </Border>
+
+                                    <Label Text="{Binding Precio, StringFormat='${0:F2}'}"
+                                           HorizontalTextAlignment="End"
+                                           FontAttributes="Bold"
+                                           FontSize="16"
+                                           TextColor="#22C7F0" />
+                                </VerticalStackLayout>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </RefreshView>
+    </Grid>
+</ContentPage>

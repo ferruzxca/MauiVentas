@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGestorTecnologia.Pages.TicketPage"
+             Title="Ticket">
+    <ContentPage.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+            <GradientStop Color="#0B0A12" Offset="0.0" />
+            <GradientStop Color="#1A1230" Offset="0.55" />
+            <GradientStop Color="#0F1624" Offset="1.0" />
+        </LinearGradientBrush>
+    </ContentPage.Background>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="14">
+            <Border x:Name="TicketCard"
+                    StrokeShape="RoundRectangle 20"
+                    StrokeThickness="1"
+                    Stroke="#3F3A5D"
+                    BackgroundColor="#181628"
+                    Padding="18"
+                    Opacity="0"
+                    TranslationY="24">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Ticket de Venta"
+                           FontSize="26"
+                           FontAttributes="Bold"
+                           TextColor="#F8F7FF" />
+
+                    <Label x:Name="FolioLabel"
+                           FontSize="13"
+                           TextColor="#BEB9DA" />
+
+                    <Label x:Name="FechaLabel"
+                           FontSize="13"
+                           TextColor="#BEB9DA" />
+
+                    <BoxView HeightRequest="1" Color="#35314C" />
+
+                    <Label x:Name="VendedorLabel"
+                           FontSize="14"
+                           TextColor="#F8F7FF" />
+
+                    <Label x:Name="ProductoLabel"
+                           FontSize="17"
+                           FontAttributes="Bold"
+                           TextColor="#FFFFFF" />
+
+                    <Grid ColumnDefinitions="*,*"
+                          RowDefinitions="Auto,Auto,Auto"
+                          ColumnSpacing="10"
+                          RowSpacing="6">
+                        <Label Text="Marca"
+                               Grid.Row="0"
+                               Grid.Column="0"
+                               TextColor="#9AA2C6" />
+                        <Label x:Name="MarcaValueLabel"
+                               Grid.Row="0"
+                               Grid.Column="1"
+                               HorizontalTextAlignment="End"
+                               TextColor="#F8F7FF" />
+
+                        <Label Text="Cantidad"
+                               Grid.Row="1"
+                               Grid.Column="0"
+                               TextColor="#9AA2C6" />
+                        <Label x:Name="CantidadValueLabel"
+                               Grid.Row="1"
+                               Grid.Column="1"
+                               HorizontalTextAlignment="End"
+                               TextColor="#F8F7FF" />
+
+                        <Label Text="Precio unitario"
+                               Grid.Row="2"
+                               Grid.Column="0"
+                               TextColor="#9AA2C6" />
+                        <Label x:Name="PrecioValueLabel"
+                               Grid.Row="2"
+                               Grid.Column="1"
+                               HorizontalTextAlignment="End"
+                               TextColor="#F8F7FF" />
+                    </Grid>
+
+                    <BoxView HeightRequest="1" Color="#35314C" />
+
+                    <Grid ColumnDefinitions="*,Auto" VerticalOptions="Center">
+                        <Label Text="Total"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="#FF4FA8" />
+                        <Label x:Name="TotalLabel"
+                               Grid.Column="1"
+                               FontSize="24"
+                               FontAttributes="Bold"
+                               TextColor="#22C7F0" />
+                    </Grid>
+
+                    <Label x:Name="StockLabel"
+                           FontSize="13"
+                           TextColor="#D0C7FF" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button x:Name="GuardarPdfButton"
+                    Text="Guardar PDF"
+                    Clicked="OnGuardarPdfClicked"
+                    BackgroundColor="#FF4FA8"
+                    TextColor="White" />
+
+            <Button Text="Nueva venta"
+                    Clicked="OnNuevaVentaClicked"
+                    BackgroundColor="#2A2642"
+                    TextColor="#F8F7FF" />
+
+            <Label x:Name="EstadoLabel"
+                   FontSize="13"
+                   TextColor="#CFC8EC" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="AppGestorTecnologia" mvid="db6f651518af40afaaf8eec61a215557">
+  <java-to-managed>
+    <entry java-name="crc64de694cca7ef810d2/MainActivity" managed-name="AppGestorTecnologia.MainActivity, AppGestorTecnologia" managed-type-token-id="33554442" />
+    <entry java-name="crc64de694cca7ef810d2/MainApplication" managed-name="AppGestorTecnologia.MainApplication, AppGestorTecnologia" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64de694cca7ef810d2/MainActivity" managed-name="AppGestorTecnologia.MainActivity, AppGestorTecnologia" managed-type-token-id="33554442" />
+    <entry java-name="crc64de694cca7ef810d2/MainApplication" managed-name="AppGestorTecnologia.MainApplication, AppGestorTecnologia" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>

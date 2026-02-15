@@ -1,0 +1,4 @@
+/Users/raulferruzca/Documents/Documentos/Escuela/UnDecimoCuatrimestre/Nube/PrimerParcial/AppGestorTecnologia/bin/Release/net10.0-android/publish/com.companyname.appgestortecnologia-Signed.aab
+/Users/raulferruzca/Documents/Documentos/Escuela/UnDecimoCuatrimestre/Nube/PrimerParcial/AppGestorTecnologia/bin/Release/net10.0-android/publish/com.companyname.appgestortecnologia.aab
+/Users/raulferruzca/Documents/Documentos/Escuela/UnDecimoCuatrimestre/Nube/PrimerParcial/AppGestorTecnologia/bin/Release/net10.0-android/publish/com.companyname.appgestortecnologia-Signed.apk
+/Users/raulferruzca/Documents/Documentos/Escuela/UnDecimoCuatrimestre/Nube/PrimerParcial/AppGestorTecnologia/bin/Release/net10.0-android/publish/_Microsoft.Android.Resource.Designer.dll
